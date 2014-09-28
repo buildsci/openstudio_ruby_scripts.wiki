@@ -1,6 +1,5 @@
-## Basic Methods
-
 # Get Unique Objects
+## Basic Methods
 The following objects are unique:
 * Building
 * Site
