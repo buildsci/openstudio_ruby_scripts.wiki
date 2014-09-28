@@ -22,12 +22,11 @@ Therefore, to get these unique model objects, the following "get" methods need t
 * getFacility
 * getSimulationControl
 * getRunPeriod
-* getTimestep //note: it is not getTimeStep
+* getTimestep (Note: it is not getTimeStep)
 * Surface Convection
-		self.getInsideSurfaceConvectionAlgorithm.setAlgorithm("TARP")
-		self.getOutsideSurfaceConvectionAlgorithm.setAlgorithm("DOE-2")
-		heatBalance=self.getHeatBalanceAlgorithm
-
+  ** self.getInsideSurfaceConvectionAlgorithm.setAlgorithm("TARP")
+  ** self.getOutsideSurfaceConvectionAlgorithm.setAlgorithm("DOE-2")
+  ** heatBalance=self.getHeatBalanceAlgorithm
 * Zone Air Heat Balance Algorithm
 self.getZoneAirHeatBalanceAlgorithm.setAlgorithm("AnalyticalSolution")
 * Convergence Limits
