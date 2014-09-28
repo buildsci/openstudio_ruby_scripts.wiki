@@ -44,4 +44,8 @@ It is important to note that some of the fields for the unique objects are under
 
 Also, it is important to note that when user gets some of the unique objects, the API automatically provides the minimum number of fields that the object needs. However, for some of the objects this does not happen. The following example illustrates this difference.
 
+* Example of getBuilding (This method creates all of the necessary fields when the method is used)
 ![Image of gitBuilding](https://github.com/buildsci/openstudio_example_scripts/blob/master/getBuildingExample.PNG)
+
+* Example of getConvergenceLimits (This method does not create all of the necessary fields when the method is used)
+![Image of gitConvergenceLimits](https://github.com/buildsci/openstudio_example_scripts/blob/master/getConvergenceLimits.PNG)
