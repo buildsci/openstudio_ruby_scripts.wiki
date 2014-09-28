@@ -34,7 +34,9 @@ Therefore, to get these unique model objects, the following "get" methods need t
 Then, when the user gets the unique model objects, the values for each field can be set. The following example shows how different fields in the OS:Building objects can be set.
 ```
 # get the building
-`building=self.getBuilding`
-`building.setName("OpenStudioModel")`
-`building.setNorthAxis(180.0)`
+building=self.getBuilding
+# set the model name
+building.setName("OpenStudioModel")
+# set the north axis of the building
+building.setNorthAxis(180.0)
 ```
