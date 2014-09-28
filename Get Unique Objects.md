@@ -55,5 +55,6 @@ For the first type of get unique objects, similar to getBuilding, it is easier t
 ```
 # get the convergence limits 
 convergenceLimits=getConvergenceLimits
+# set the minimum number of system timestep
 convergenceLimits.setMinimumSystemTimestep(2)
 ```
