@@ -40,3 +40,5 @@ building.setName("OpenStudioModel")
 # set the north axis of the building
 building.setNorthAxis(180.0)
 ```
+
+It is important to note that some of the fields for the unique objects are under different objects in E+ and OpenStudio. An example is "Terrain" field. In E+, this field is under the "Building"; however, in the OpenStudio, this field is under "Site" object. Therefore, to set the value, this code needs to be used: `model.getSite.setTerrain("City")`.
