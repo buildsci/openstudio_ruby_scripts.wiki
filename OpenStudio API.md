@@ -35,5 +35,5 @@ Then, when the user gets the unique model objects, the values for each field can
 
 # get the building
 `building=self.getBuilding`
-`building.setName("OpenStudioModel")
-`building.setNorthAxis(180.0)
+`building.setName("OpenStudioModel")`
+`building.setNorthAxis(180.0)`
