@@ -24,16 +24,11 @@ Therefore, to get these unique model objects, the following "get" methods need t
 * getRunPeriod
 * getTimestep (Note: it is not getTimeStep)
 * Surface Convection
-  * model.getInsideSurfaceConvectionAlgorithm.setAlgorithm("TARP")
-  ** self.getOutsideSurfaceConvectionAlgorithm.setAlgorithm("DOE-2")
-  ** heatBalance=self.getHeatBalanceAlgorithm
-* Zone Air Heat Balance Algorithm
-self.getZoneAirHeatBalanceAlgorithm.setAlgorithm("AnalyticalSolution")
-* Convergence Limits
-getConvergenceLimits
-* Sizing Parameters
-self.getSizingParameters
-* Sizing Period
-* Shadow Calculation
-getShadowCalculation
+  * model.getInsideSurfaceConvectionAlgorithm.setAlgorithm("TARP") 
+  * model.getOutsideSurfaceConvectionAlgorithm.setAlgorithm("DOE-2")
+  * model.getHeatBalanceAlgorithm
+* model.getZoneAirHeatBalanceAlgorithm.setAlgorithm("AnalyticalSolution")
+* model.getConvergenceLimits
+* model.getSizingParameters
+* model.getShadowCalculation
 
