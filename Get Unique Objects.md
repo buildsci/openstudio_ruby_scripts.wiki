@@ -49,3 +49,11 @@ Also, it is important to note that when user gets some of the unique objects, th
 
 * Example of getConvergenceLimits (This method does not create all of the necessary fields when the method is used)
 ![Image of gitConvergenceLimits](https://github.com/buildsci/openstudio_example_scripts/blob/master/getConvergenceLimits.PNG)
+
+For the first type of get unique objects, similar to getBuilding, it is easier to guess how to set the fields and what fields are inside of the object. For example, the `getBuilding` shows that the `Terrain` is not part of this object. E+ developers usually set the `Terrain` in the `Building,` object. For the second type of get unique objects, similar to `getConvergenceLimits`, the OpenStudio user needs to check the OpenStudio github repository or guess the fields from the E+ idf file. Here is an example to add additional fields to the second type of get unique objects.
+
+```
+# get the convergence limits 
+convergenceLimits=getConvergenceLimits
+convergenceLimits.setMinimumSystemTimestep(2)
+```
