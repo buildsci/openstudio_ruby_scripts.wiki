@@ -8,27 +8,32 @@ The following objects are unique:
 * Simulation Control
 * Run Period
 * Time Step
-* Surface Convection
+* Inside Surface Convection Algorithm
+* Outside Surface Convection Algorithm
+* Heat Balance Algorithm
 * Zone Air Heat Balance Algorithm
 * Convergence Limits
 * Sizing Parameters
-* Sizing Period
 * Shadow Calculation
 
 Therefore, to get these unique model objects, the following "get" methods need to be used:
-
 * getBuilding
 * getSite
 * getFacility
 * getSimulationControl
 * getRunPeriod
 * getTimestep (Note: it is not getTimeStep)
-* Surface Convection
-  * model.getInsideSurfaceConvectionAlgorithm.setAlgorithm("TARP") 
-  * model.getOutsideSurfaceConvectionAlgorithm.setAlgorithm("DOE-2")
-  * model.getHeatBalanceAlgorithm
-* model.getZoneAirHeatBalanceAlgorithm.setAlgorithm("AnalyticalSolution")
-* model.getConvergenceLimits
-* model.getSizingParameters
-* model.getShadowCalculation
+* getInsideSurfaceConvectionAlgorithm.setAlgorithm("TARP") 
+* getOutsideSurfaceConvectionAlgorithm.setAlgorithm("DOE-2")
+* getHeatBalanceAlgorithm
+* getZoneAirHeatBalanceAlgorithm.setAlgorithm("AnalyticalSolution")
+* getConvergenceLimits
+* getSizingParameters
+* getShadowCalculation
 
+Then, when the user gets the unique model objects, the values for each field can be set. The following example shows how different fields in the OS:Building objects can be set.
+
+# get the building
+`building=self.getBuilding
+`building.setName("OpenStudioModel")
+`building.setNorthAxis(180.0)
