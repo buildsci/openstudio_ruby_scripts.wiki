@@ -8,6 +8,9 @@ model=OpenStudio::Model::Model.new
 model.getRunPeriod
 ```
 
+![Image of IRB](https://github.com/buildsci/openstudio_ruby_scripts/blob/master/gettingStartedWithIRB/irb%20example.PNG)
+
+
 #### Using IRB Completion to Facilitate Using the API
 ![Image of IRB Completion](https://github.com/buildsci/openstudio_ruby_scripts/blob/master/gettingStartedWithIRB/irb_completion_example.PNG)
 
