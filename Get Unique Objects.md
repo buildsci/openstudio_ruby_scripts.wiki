@@ -40,7 +40,12 @@ building.setName("OpenStudioModel")
 building.setNorthAxis(180.0)
 ```
 
-It is important to note that some of the fields for the unique objects are under different objects in E+ and OpenStudio. An example is "Terrain" field. In E+, this field is under the "Building"; however, in the OpenStudio, this field is under "Site" object. Therefore, to set the value, this code needs to be used: `model.getSite.setTerrain("City")`.
+It is important to note that some of the fields for the unique objects are under different objects in E+ and OpenStudio. An example is "Terrain" field. In E+, this field is under the "Building"; however, in the OpenStudio, this field is under "Site" object. Therefore, to set the value, this code needs to be used: 
+```
+# set the terrain. "City", "Country", "Suburbs", "Ocean", "Urban" are the options 
+# For detailed information about this field, please visit the E+ I/O Reference
+model.getSite.setTerrain("City")
+```
 
 Also, it is important to note that when user gets some of the unique objects, the API automatically provides the minimum number of fields that the object needs. However, for some of the objects this does not happen. The following example illustrates this difference.
 
