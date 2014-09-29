@@ -9,7 +9,7 @@ model.getRunPeriod
 ```
 
 #### Using IRB Completion to Facilitate Using the API
-
+![Image of IRB Completion](https://github.com/buildsci/openstudio_ruby_scripts/blob/master/gettingStartedWithIRB/irb_completion_example.PNG)
 
 #### Call a Specific Version of the IRB
 If you have a specific OpenStudio building that need to call, you need to use `irb -I build-make/OpenStudioCode-prefix/src/OpenStudioCore-build/ruby` to call this specific version.
