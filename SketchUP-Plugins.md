@@ -1,0 +1,2 @@
+### Add New User Scripts for the SketchUP Basic Shapes
+The user can write the basic building shapes in the measure format and then place the written basic geometry in the user_scripts folder of the OpenStudio Folder. For example, for the OpenStudio 1.3.0, the basic shapes can be placed in the `C:\Program Files (x86)\OpenStudio 1.3.0\Ruby\openstudio\sketchup_plugin\user_scripts\Create Standard Building Shapes`
