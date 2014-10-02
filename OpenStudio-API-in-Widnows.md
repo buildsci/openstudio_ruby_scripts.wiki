@@ -8,3 +8,5 @@ It is important to note that this is installation is very tricky. If the instruc
   2. [OpenStudio Recommendation](https://openstudio.nrel.gov/getting-started-developer/getting-started-windows): Install the ruby (1.8.6) from the following link:
   3. [Ruby](http://developer.nrel.gov/downloads/buildings/openstudio/src/ruby-1.8.6-msvc.zip): MSVC Ruby 1.8.6 - This MSVC build of Ruby is required to build OpenStudio. To install, unzip to `C:\Ruby` or other desired location.
   4. During the installation, make sure to check the “add ruby executables to your path” and “associate .rb and .rbw files with this ruby installation” (Note: This will add the ruby folder to the path)
+
+![ruby187 installation in windows](https://github.com/buildsci/openstudio_ruby_scripts/blob/master/rubyInWindows/ruby187_installation.PNG)
