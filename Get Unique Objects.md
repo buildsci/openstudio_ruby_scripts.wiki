@@ -63,3 +63,20 @@ convergenceLimits=model.getConvergenceLimits
 # set the minimum number of system timestep
 convergenceLimits.setMinimumSystemTimestep(2)
 ```
+
+### Facility
+This section explains different methods available in the `OS:Facility`. The following codes show how to add the exterior lights to the model.
+
+```
+# get the facility
+facility = model.getFacility
+# check if the facility has already exterior lights
+if facility.to_ExteriorLightsDefinition.empty?
+  puts "\nNo exterior light is defined\n"
+end
+
+# create exterior light definition
+exterior_Lights_Definition = OpenStudio::Model::ExteriorLightsDefinition.new(model)
+exterior_Lights_Definition.setName("Exterior Light Level - 1500W")
+exterior_Lights_Definition.setDesignLevel(1500)
+```
