@@ -10,3 +10,6 @@ It is important to note that this is installation is very tricky. If the instruc
   4. During the installation, make sure to check the “add ruby executables to your path” and “associate .rb and .rbw files with this ruby installation” (Note: This will add the ruby folder to the path)
 
 ![ruby187 installation in windows](https://github.com/buildsci/openstudio_ruby_scripts/blob/master/rubyInWindows/ruby187_installation.PNG)
+
+2. Open the `\lib\ruby\site_ruby` folder in the ruby folder and search for the `openstudio.rb` file (For example, for my computer, the path is `C:\Ruby187\lib\ruby\site_ruby`). If you cannot find the file, create a `openstudio.rb` file and point out to the ruby bindings (For example, for my computer the text in the file is `require "C:\Program Files (x86)\OpenStudio 1.3.0\Ruby\openstudio.rb"`). 
+3. There is no need to add any other paths to the environmental variables. Otherwise, the conflict between the OpenSSL will cause error message. 
