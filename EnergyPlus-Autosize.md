@@ -40,3 +40,29 @@ Component Sizing Information, Fan:ConstantVolume, FAN CONSTANT VOLUME 12, Design
 ```
 
 User can see that there is no field for the `Maximum Hot Water or Steam Flow Rate {m3/s}` in the eio file.
+
+This is similarly valid for system 8, for the 'ZoneHVAC:UnitHeater' object in the `RefBldgLargeHotelPre1980_v1.4_7.2_5A_USA_IL_CHICAGO-OHARE`.
+
+***IDF File Section**
+```
+ZoneHVAC:UnitHeater,
+  Corridor_Flr_6 Unit Heater,  !- Name
+  ALWAYS_ON,               !- Availability Schedule Name
+  Corridor_Flr_6 Unit Heater Exhaust Node,  !- Air Inlet Node Name
+  Corridor_Flr_6 Unit Heater Inlet Node Name,  !- Air Outlet Node Name
+  Fan:ConstantVolume,      !- Supply Air Fan Object Type
+  Corridor_Flr_6 Unit HeaterFan,  !- Supply Air Fan Name
+  AUTOSIZE,                !- Maximum Supply Air Flow Rate {m3/s}
+  OnOff,                   !- Fan Control Type
+  Coil:Heating:Electric,   !- Heating Coil Object Type
+  Corridor_Flr_6 Unit Heater coil,  !- Heating Coil Name
+  AUTOSIZE,                !- Maximum Hot Water or Steam Flow Rate {m3/s}
+  0.0,                     !- Minimum Hot Water or Steam Flow Rate {m3/s}
+  0.001,                   !- Heating Convergence Tolerance
+  ;                        !- Availability Manager List Name
+```
+
+**EIO File Section**
+```
+Component Sizing Information, ZoneHVAC:UnitHeater, CORRIDOR_FLR_6 UNIT HEATER, Maximum Supply Air Flow Rate [m3/s], 0.55190
+```
