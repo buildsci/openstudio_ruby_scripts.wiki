@@ -1,0 +1,1 @@
+This page summarizes how the EnergyPlus outputs from the eio file can be used to hard size the autosize fields in the EnergyPlus idf file. 
