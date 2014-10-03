@@ -43,7 +43,7 @@ User can see that there is no field for the `Maximum Hot Water or Steam Flow Rat
 
 This is similarly valid for system 8, for the 'ZoneHVAC:UnitHeater' object in the `RefBldgLargeHotelPre1980_v1.4_7.2_5A_USA_IL_CHICAGO-OHARE`.
 
-***IDF File Section**
+**IDF File Section**
 ```
 ZoneHVAC:UnitHeater,
   Corridor_Flr_6 Unit Heater,  !- Name
