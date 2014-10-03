@@ -1,1 +1,44 @@
+**UNDER DEVELOPMENT**
 This page summarizes how the EnergyPlus outputs from the eio file can be used to hard size the autosize fields in the EnergyPlus idf file. 
+
+
+#### System 6
+For the system 6, user can find all of the autosize fields in the eio file for the 'AirTerminal:SingleDuct:ParallelPIU:Reheat,` except the `Maximum Hot Water or Steam Flow Rate {m3/s}`. Since the system is electric, `Coil:Heating:Electric` and `Coil Heating Electric 13`, `Maximum Hot Water or Steam Flow Rate {m3/s}` does need to be hard sized from the eio file. Part of the idf for the `AirTerminal:SingleDuct:ParallelPIU:Reheat,` and the 
+
+
+```
+AirTerminal:SingleDuct:ParallelPIU:Reheat,
+  Air Terminal Single Duct Parallel PIU Reheat 12, !- Name
+  Always On Discrete,                     !- Availability Schedule Name
+  Autosize,                               !- Maximum Primary Air Flow Rate {m3/s}
+  Autosize,                               !- Maximum Secondary Air Flow Rate {m3/s}
+  Autosize,                               !- Minimum Primary Air Flow Fraction
+  Autosize,                               !- Fan On Flow Fraction
+  Node 71,                                !- Supply Air Inlet Node Name
+  Node 72,                                !- Secondary Air Inlet Node Name
+  Node 69,                                !- Outlet Node Name
+  Air Terminal Single Duct Parallel PIU Reheat 12 Mixer Outlet, !- Reheat Coil Air Inlet Node Name
+  Air Terminal Single Duct Parallel PIU Reheat 12 Mixer, !- Zone Mixer Name
+  Fan Constant Volume 12,                 !- Fan Name
+  Coil:Heating:Electric,                  !- Reheat Coil Object Type
+  Coil Heating Electric 13,               !- Reheat Coil Name
+  Autosize,                               !- Maximum Hot Water or Steam Flow Rate {m3/s}
+  0,                                      !- Minimum Hot Water or Steam Flow Rate {m3/s}
+  ,                                       !- Hot Water or Steam Inlet Node Name
+  0.001;
+```
+
+```
+! <Component Sizing Information>, Component Type, Component Name, Input Field Description, Value
+
+ Component Sizing Information, AirTerminal:SingleDuct:ParallelPIU:Reheat, AIR TERMINAL SINGLE DUCT PARALLEL PIU REHEAT 12, Design Size Maximum Primary Air Flow Rate [m3/s], 0.96846
+
+ Component Sizing Information, AirTerminal:SingleDuct:ParallelPIU:Reheat, AIR TERMINAL SINGLE DUCT PARALLEL PIU REHEAT 12, Design Size Maximum Secondary Air Flow Rate [m3/s], 0.96846
+
+ Component Sizing Information, AirTerminal:SingleDuct:ParallelPIU:Reheat, AIR TERMINAL SINGLE DUCT PARALLEL PIU REHEAT 12, Design Size Minimum Primary Air Flow Fraction, 7.39604E-002
+
+ Component Sizing Information, AirTerminal:SingleDuct:ParallelPIU:Reheat, AIR TERMINAL SINGLE DUCT PARALLEL PIU REHEAT 12, Design Size Fan On Flow Fraction, 7.39604E-002
+
+ Component Sizing Information, Fan:ConstantVolume, FAN CONSTANT VOLUME 12, Design Size Maximum Flow Rate [m3/s], 0.96846
+
+```
