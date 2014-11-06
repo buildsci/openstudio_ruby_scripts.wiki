@@ -1,6 +1,6 @@
 This section provides examples on how to create, get, and set HVAC systems and components.
 
-#### System 1
+### System 1
 
 ```
 # add a system type 1 - PTAC to each zone, using the HVAC templates
