@@ -2,10 +2,14 @@ This section provides examples on how to create, get, and set HVAC systems and c
 
 #### System 1
 # add a system type 1 - PTAC to each zone, using the HVAC templates
-```hvac = OpenStudio::Model::addSystemType1(self, zones)```
+```
+hvac = OpenStudio::Model::addSystemType1(self, zones)
+```
 
 To modify the inputs, for example, one can get the plant loops:
-```plantLoops=getPlantLoops```
+```
+plantLoops=getPlantLoops
+```
 
 Then, you can get the heating coil
 ```
