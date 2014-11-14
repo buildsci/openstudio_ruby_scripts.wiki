@@ -28,7 +28,7 @@ newConstruction=constructions.clone(outputModel)
 ```
 
 #### Notes
-##### Clone inside of a loop
+##### 1. Clone inside of a loop
 If you need to clone within a loop, ruby does not recognize the clone outside of the loop scope. For example, the last puts in this code does not recognize 'newConstruction'. Therefore, you will get an error message
 
 ```
