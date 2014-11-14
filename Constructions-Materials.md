@@ -32,7 +32,6 @@ newConstruction=constructions.clone(outputModel)
 If you need to clone within a loop, ruby does not recognize the clone outside of the loop scope. For example, the last puts in this code does not recognize 'newConstruction'. Therefore, you will get an error message
 
 ```
-modifiedConstructions=[]
 constructions.each do |construction|
   newConstruction=construction.clone(outputModel)
 end
