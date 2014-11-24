@@ -15,3 +15,14 @@ sudo apt-get remove ruby2.0
 sudo apt-get install ruby2.0
 
 ```
+
+Also, if still the problem exists, ruby to find where ruby is installed on the system with:
+
+```
+which ruby
+```
+
+You should see:
+```
+/usr/bin/ruby
+```
