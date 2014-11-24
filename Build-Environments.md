@@ -26,3 +26,27 @@ You should see:
 ```
 /usr/bin/ruby
 ```
+
+If you see that ruby is installed on `/usr/local/bin` or something similar. You should remove ruby and installed official ruby 2.0 package. Most probably, you can try to use
+
+```
+sudo apt-get -f install 
+```
+
+When you use `ls -al /usr/bin | grep ruby`, you should see the above version of ruby installed on your system. To make sure that your built environment has the updated symlinks for the default ruby 2.0, you need to make sure  the ruby 2.0 remnants from `/usr/local/bin` including `erb, gem, irb, rdoc, ri, ruby, and testrb executables` are removed. Here is how you can remove the remnants:
+
+```
+cd /usr/local/bin
+sudo rm -f erb gem irb rdoc ri ruby testrb
+
+```
+
+There should also some ruby 2.0 remnant folders and other locations. You need to check `/usr/local/lib` and `/usr/local/share`; then, just type `sudo rm -rf anything ruby related`.
+
+Right now, you should be able to create the symlinks:
+
+```
+for i in erb gem irb rdoc ri ruby testrb; do
+    sudo ln -s /usr/bin/$i''2.0 /usr/local/bin/$i
+done
+```
