@@ -86,3 +86,5 @@ ccmake build-make
 ```
 * You should make sure the `Build_V8_Bindings` and `Build_SWIG` are `ON`. Here is a screenshot:
 ![ccmake node bindings](https://raw.githubusercontent.com/buildsci/openstudio_ruby_scripts/master/builtEnvironments/ccmake_node_bindings.PNG)
+* After you have turned `ON` these two new items. Press `c` to configure. You should see a warning:
+![swig warning for the node bindings](https://raw.githubusercontent.com/buildsci/openstudio_ruby_scripts/master/builtEnvironments/ccmake_node_bindings_configure.PNG)
