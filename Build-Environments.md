@@ -1,6 +1,16 @@
 #Build Environments
 
 ## OpenStudio (1.4.1 or higher) - Linux
+For detailed information about the build environments, please, follow the instructions on the [OpenStudio's repository on the github](https://github.com/NREL/OpenStudio/wiki/Configuring-OpenStudio-Build-Environments). This section provides a brief instructions for superbuild and additional resources for troubleshooting. 
+
+### Note 1
+In addition to the existing dependencies, you may need to install 
+
+```
+sudo apt-get install dpkg-dev git libboost1.55-dev clang
+```
+
+### Note 2
 Sometimes during the building for the new version of the OpenStudio, there might be difficulties associated with the installation ruby 2.0. Basically, this is important to consider:
 * Ruby 1.9 should be the actual default one.
 * Ruby 2.0 should be also installed. 
