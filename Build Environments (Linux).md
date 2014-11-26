@@ -157,12 +157,12 @@ sudo make package
 
 * **NOTE:** it is very important to use `sudo`; otherwise, the build will fail.
 
-### Note 1
+#### Note 1
 Builds are based on the machine you’re building on. For example:
 * 32bit linux = 32bit package
 * 64bit linux - 64bit package
 
-### Note 2
+#### Note 2
 * Make package basically look for the install commands and perform staging to add the exact folders. It also archives the version that does not need it. It is not just zipping the files. It requires to have ruby; it is not optional anymore. 
 
 ## OpenStudio (1.4.1 or higher)
