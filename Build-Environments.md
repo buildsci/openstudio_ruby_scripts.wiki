@@ -85,6 +85,13 @@ sudo apt-get bison flex byacc
 ccmake build-make
 ```
 * You should make sure the `Build_V8_Bindings` and `Build_SWIG` are `ON`. Here is a screenshot:
+
 ![ccmake node bindings](https://raw.githubusercontent.com/buildsci/openstudio_ruby_scripts/master/builtEnvironments/ccmake_node_bindings.PNG)
 * After you have turned `ON` these two new items. Press `c` to configure. You should see a warning:
+
 ![swig warning for the node bindings](https://raw.githubusercontent.com/buildsci/openstudio_ruby_scripts/master/builtEnvironments/ccmake_node_bindings_configure.PNG)
+
+* Press `e` to exit the warning and then press `c` to reconfigure and `g` to generate.
+* If you would like to create a `deb` file for the installation, you need to turn `ON`, the `CPACK_BINARY_DEB`. Here is a screenshot:
+
+![swig warning for the node bindings](https://raw.githubusercontent.com/buildsci/openstudio_ruby_scripts/master/builtEnvironments/ccmake_node_bindings_deb.PNG)
