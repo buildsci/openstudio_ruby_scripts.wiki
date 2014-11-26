@@ -15,7 +15,8 @@ sudo apt-get install dpkg-dev git libboost1.55-dev clang
 ```
 
 Otherwise, you'll receive the following error message:
-[!libboost error message](https://raw.githubusercontent.com/buildsci/openstudio_ruby_scripts/master/builtEnvironments/libboost1.55-dev_error_message.PNG)
+![libboost error message](https://raw.githubusercontent.com/buildsci/openstudio_ruby_scripts/master/builtEnvironments/libboost1.55-dev_error_message.PNG)
+
 ### Note 2
 Sometimes during the building for the new version of the OpenStudio, there might be difficulties associated with the installation ruby 2.0. Basically, this is important to consider:
 * Ruby 1.9 should be the actual default one.
