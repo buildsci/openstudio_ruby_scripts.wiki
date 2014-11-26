@@ -64,8 +64,8 @@ done
 
 ## Update a Build
 To update a build, follow the following instructions:
-* `git pull`
-*To update the branch each time. In the main folder (one before the build-make) folder, type `make - C build-make`. This will update the main folder.
+* In the main branch, type `git pull`
+* To update the branch each time. In the main folder (one before the build-make) folder, type `make - C build-make`. This will update the main folder.
 * To update the core OpenStudio bindings. Type: `make -C build-make/OpenStudioCore-prefix/src/OpenStudioCore-build`
 * or when using ruby commands: `ruby -I build-make/OpenStudioCode-prefix/src/OpenStudioCore-build/ruby`
 * Then, type `require 'openstudio'`
