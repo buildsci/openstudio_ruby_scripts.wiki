@@ -80,6 +80,9 @@ OpenStudio enables to build different built environments. This section provides 
 ```
 sudo apt-get bison flex byacc
 ```
-* Type `ccmake build-make` 
-
-
+* Type the following text to customize the build:
+```
+ccmake build-make
+```
+* You should make sure the `Build_V8_Bindings` and `Build_SWIG` are `ON`. Here is a screenshot:
+![ccmake node bindings](https://raw.githubusercontent.com/buildsci/openstudio_ruby_scripts/master/builtEnvironments/ccmake_node_bindings.PNG)
