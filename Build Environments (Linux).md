@@ -60,7 +60,7 @@ rm -rf dakota-5.4.0.src/
 ```
 git clone https://github.com/NREL/OpenStudio.git
 ```
-The output is something similar to:
+* The output is something similar to:
 ```
 Cloning into 'OpenStudio'...
 remote: Counting objects: 17388, done.
@@ -74,7 +74,7 @@ Resolving deltas: 100% (10356/10356), done.
 cd OpenStudio
 ```
 * You should see the folders/files created from the github repository:
-
+![cloned OpenStudio folder](https://raw.githubusercontent.com/buildsci/openstudio_ruby_scripts/master/builtEnvironments/clonedOpenStudio.PNG)
 
 
 
