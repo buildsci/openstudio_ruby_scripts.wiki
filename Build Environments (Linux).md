@@ -1,6 +1,10 @@
 #Build Environments
 
-## OpenStudio (1.4.1 or higher) - Linux
+## OpenStudio (1.4.0 or older)
+
+
+
+## OpenStudio (1.4.1 or higher)
 For detailed information about the build environments, please, follow the instructions on the [OpenStudio's repository on the github](https://github.com/NREL/OpenStudio/wiki/Configuring-OpenStudio-Build-Environments). This section provides a brief instructions for superbuild and additional resources for troubleshooting. 
 
 ### Note 1
@@ -10,6 +14,8 @@ In addition to the existing dependencies, you may need to install
 sudo apt-get install dpkg-dev git libboost1.55-dev clang
 ```
 
+Otherwise, you'll receive the following error message:
+[!libboost error message](https://raw.githubusercontent.com/buildsci/openstudio_ruby_scripts/master/builtEnvironments/libboost1.55-dev_error_message.PNG)
 ### Note 2
 Sometimes during the building for the new version of the OpenStudio, there might be difficulties associated with the installation ruby 2.0. Basically, this is important to consider:
 * Ruby 1.9 should be the actual default one.
@@ -132,4 +138,5 @@ make[2]: *** [SWIG-prefix/src/SWIG-stamp/SWIG-build] Error 2
 make[1]: *** [CMakeFiles/SWIG.dir/all] Error 2
 make: *** [all] Error 2
 ```
+
 
