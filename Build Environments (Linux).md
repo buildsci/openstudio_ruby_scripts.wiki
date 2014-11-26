@@ -150,6 +150,8 @@ OpenStudioCore-prefix/src/OpenStudioCore-build/Products
 * **To make a package**, you need to turn on `CPACK_BINARY_DEB`. You need to type `ccmake` in the `build-make` folder:
 ![DEB](https://raw.githubusercontent.com/buildsci/openstudio_ruby_scripts/master/builtEnvironments/ccmake-2.PNG)
 
+* When, you have turned on the _DEB_, you need to type _c_ to configure and press _g_ to generate. It is important to note that sometimes to go to the advanced page, you may need to press _t_ to reach out to the _DEB_ option.
+
 * After the `DEB` is on, you can make the `DEB` package. Type,
 ```
 sudo make package
@@ -300,5 +302,4 @@ make[2]: *** [SWIG-prefix/src/SWIG-stamp/SWIG-build] Error 2
 make[1]: *** [CMakeFiles/SWIG.dir/all] Error 2
 make: *** [all] Error 2
 ```
-
 
