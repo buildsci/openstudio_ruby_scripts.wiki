@@ -95,3 +95,41 @@ ccmake build-make
 * If you would like to create a `deb` file for the installation, you need to turn `ON`, the `CPACK_BINARY_DEB`. Here is a screenshot:
 
 ![swig warning for the node bindings](https://raw.githubusercontent.com/buildsci/openstudio_ruby_scripts/master/builtEnvironments/ccmake_node_bindings_deb.PNG)
+
+### Note (Possible Error Messages)
+If you do not turn on the `BUILD_SWIG`, you might get the following error message: 
+
+```
+[ 14%] Built target ruby_OpenStudioUtilitiesTime
+Scanning dependencies of target ruby_OpenStudioUtilitiesUnits
+[ 14%] Building CXX object src/utilities/CMakeFiles/ruby_OpenStudioUtilitiesUnits.dir/ruby_OpenStudioUtilitiesUnits_wrap.cxx.o
+Linking CXX shared module ../../Products/ruby/openstudioutilitiesunits.so
+[ 14%] Built target ruby_OpenStudioUtilitiesUnits
+[ 14%] Generating v8_OpenStudioUtilities_wrap.cxx
+swig error : Unrecognized option -javascript
+swig error : Unrecognized option -v8
+Use 'swig -help' for available options.
+make[5]: *** [src/utilities/v8_OpenStudioUtilities_wrap.cxx] Error 1
+make[4]: *** [src/utilities/CMakeFiles/v8_OpenStudioUtilities.dir/all] Error 2
+make[3]: *** [all] Error 2
+make[2]: *** [OpenStudioCore-prefix/src/OpenStudioCore-stamp/OpenStudioCore-build] Error 2
+make[1]: *** [CMakeFiles/OpenStudioCore.dir/all] Error 2
+make: *** [all] Error 2
+```
+
+This error message happens. Also, when you turn on the V8 and node bindings. Make sure, you have the dependencies `sudo apt-get install bison flex byass`; otherwise, you will receive these error messages: 
+
+```
+config.status: creating preinst-swig
+config.status: creating CCache/ccache_swig_config.h
+config.status: creating Source/Include/swigconfig.h
+config.status: executing depfiles commands
+[ 79%] Performing build step for 'SWIG'
+../../SWIG/Tools/config/ylwrap: line 113: yacc: command not found
+make[4]: *** [CParse/parser.c] Error 1
+make[3]: *** [source] Error 2
+make[2]: *** [SWIG-prefix/src/SWIG-stamp/SWIG-build] Error 2
+make[1]: *** [CMakeFiles/SWIG.dir/all] Error 2
+make: *** [all] Error 2
+```
+
