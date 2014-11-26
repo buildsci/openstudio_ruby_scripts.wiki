@@ -7,7 +7,7 @@ Sometimes during the building for the new version of the OpenStudio, there might
 
 Therefore, when you type `ls -al /usr/bin | grep ruby` to see the existing version of ruby installed on your machine. Also, `ruby --version`, should tell you that ruby 1.9 is the default ruby. Here is what you should see:
 
-![Image of gitBuilding](https://github.com/buildsci/openstudio_ruby_scripts/builtEnvironments/rubyVersion.png)
+![Image of gitBuilding](https://github.com/buildsci/openstudio_ruby_scripts/blob/master/builtEnvironments/rubyVersion.png)       
 
 If you do not see that ruby 1.9 as the default ruby, try to uninstall and install ruby 2.0 package.
 
