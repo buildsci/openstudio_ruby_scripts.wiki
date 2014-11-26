@@ -54,6 +54,31 @@ cd ../..
 rm -rf dakota-5.4.0.src/
 ```
 
+* **Compiling**: You have everything you need to compile OpenStudio using make. From a terminal, change to the directory where you want to locate the files related to OpenStudio. Check out the OpenStudio source code:
+
+* Clone the github develop branch:
+```
+git clone https://github.com/NREL/OpenStudio.git
+```
+The output is something similar to:
+```
+Cloning into 'OpenStudio'...
+remote: Counting objects: 17388, done.
+remote: Compressing objects: 100% (7043/7043), done.
+remote: Total 17388 (delta 10356), reused 17171 (delta 10188)
+Receiving objects: 100% (17388/17388), 94.99 MiB | 1.32 MiB/s, done.
+Resolving deltas: 100% (10356/10356), done.
+```
+* Change directories into the source code check the cloned repository:
+```
+cd OpenStudio
+```
+* You should see the folders/files created from the github repository:
+
+
+
+
+
 ## OpenStudio (1.4.1 or higher)
 For detailed information about the build environments, please, follow the instructions on the [OpenStudio's repository on the github](https://github.com/NREL/OpenStudio/wiki/Configuring-OpenStudio-Build-Environments). This section provides a brief instructions for superbuild and additional resources for troubleshooting. 
 
