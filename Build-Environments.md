@@ -73,3 +73,11 @@ To update a build, follow the following instructions:
 ### Note:
 * When you are in the main directory, e.g. "build-make" directory, you need to type `make` since you are in the directory. If you are not in the "build-make", you need to type `make -C build-make`. Basically `make -C \DIRECTORY_NAME` runs the make for the given directory.
 
+## Build Node Bindings
+OpenStudio enables to build different built environments. This section provides an overview to build node bindings. 
+
+You need to make sure that new dependencies are installed. “sudo apt-get bison flex byacc”
+
+step 1: ccmake build-make
+
+
