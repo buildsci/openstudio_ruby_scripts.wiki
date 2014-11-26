@@ -9,7 +9,6 @@ Therefore, when you type `ls -al /usr/bin | grep ruby` to see the existing versi
 
 ![Image of gitBuilding](https://github.com/buildsci/openstudio_ruby_scripts/builtEnvironments/rubyVersion.png)
 
-
 If you do not see that ruby 1.9 as the default ruby, try to uninstall and install ruby 2.0 package.
 
 ```
