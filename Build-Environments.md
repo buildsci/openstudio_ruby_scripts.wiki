@@ -70,3 +70,6 @@ To update a build, follow the following instructions:
 * or when using ruby commands: `ruby -I build-make/OpenStudioCode-prefix/src/OpenStudioCore-build/ruby`
 * Then, type `require 'openstudio'`
 
+### Note:
+* When you are in the main directory, e.g. "build-make" directory, you need to type `make` since you are in the directory. If you are not in the "build-make", you need to type `make -C build-make`. Basically `make -C \DIRECTORY_NAME` runs the make for the given directory.
+
