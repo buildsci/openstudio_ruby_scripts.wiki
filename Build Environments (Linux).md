@@ -131,7 +131,31 @@ make -j2
 -- Found Threads: TRUE  
 ```
 
+* **Compiling After Initial Build**: The initial compilation step builds OpenStudio as well as some of its larger dependencies. After the initial compilation you need build only the core OpenStudio project. The makefiles for this project are located under `\build-make\OpenStudioCore-prefix\src\OpenStudioCore-build\`.
 
+* The OpenStudio version translator relies on a configured file to determine the current version of OpenStudio.  Currently, this file must be reconfigured each iteration to the most recent version. You can do this by pointing either the ccmake or cmake-gui tool to the OpenStudioCore build directory, setting the values for CMAKE_VERSION_BUILD, CMAKE_VERSION_MAJOR, CMAKE_VERSION_MINOR to the values in the current OpenStudio.idd file, and then choosing to configure and then generate makefiles.
+
+* First, make sure the repository is updated `git status`
+* In the repository CMakeLists.txt shows the version of the file.
+![ccmakeList.txt](https://raw.githubusercontent.com/buildsci/openstudio_ruby_scripts/master/builtEnvironments/cmakeLists.PNG)
+
+* Go to the build-make directory, all of the folders are dependencies and `core-openstudio`. 
+![folder structure](https://raw.githubusercontent.com/buildsci/openstudio_ruby_scripts/master/builtEnvironments/folderStructure.PNG)
+
+* The OpenStudio core is several layers down in the ruby folder:
+```
+OpenStudioCore-prefix/src/OpenStudioCore-build/Products
+```
+
+* **To make a package**, you need to turn on `CPACK_BINARY_DEB`. You need to type `ccmake` in the `build-make` folder:
+![DEB](https://raw.githubusercontent.com/buildsci/openstudio_ruby_scripts/master/builtEnvironments/ccmake-2.PNG)
+
+* After the `DEB` is on, you can make the `DEB` package. Type,
+```
+sudo make package
+```
+
+* **NOTE**: it is very important to use `sudo`; otherwise, the build will fail.
 
 ## OpenStudio (1.4.1 or higher)
 For detailed information about the build environments, please, follow the instructions on the [OpenStudio's repository on the github](https://github.com/NREL/OpenStudio/wiki/Configuring-OpenStudio-Build-Environments). This section provides a brief instructions for superbuild and additional resources for troubleshooting. 
