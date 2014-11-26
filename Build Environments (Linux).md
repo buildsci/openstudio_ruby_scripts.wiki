@@ -12,9 +12,47 @@ The process may take more than 2 hours for the first time that the user builds a
 sudo apt-get install dpkg-dev subversion libncurses-dev cmake-curses-gui libqt4-dev libboost-all-dev ruby-dev ruby swig libxt-dev doxygen graphviz libbz2-dev
 ```
 
- 
+* **Install CMake**: For Ubuntu 12, we recommend using the latest version of CMake, rather than the standard distribution. The following commands will allow you to download and build CMake 2.8.11.2:
 
+```
+wget http://www.cmake.org/files/v2.8/cmake-2.8.11.2.tar.gz
+tar -xzf cmake-2.8.11.2.tar.gz
+rm cmake-2.8.11.2.tar.gz
+cd cmake-2.8.11.2
+./configure
+make -j2
+sudo make install
+cd ..
+rm -rf cmake-2.8.11.2
+```
 
+*  **Optionally Install Dakota (Recommended; known as MD5)**: Install gfortran, ATLAS, and LAPACK
+
+```
+sudo apt-get install gfortran libatlas-base-dev liblapack-dev
+```
+
+* Install Dakota (unknown as MD5). First time users, register [here](!https://dakota.sandia.govdistributions/download.html), then download the Dakota 5.4 source code distribution. 
+* Returning users, can download from this [link](!http://dakota.sandia.gov/distributions/dakota/5.4/download.html#bin)
+* Next, use the following commands to extract and build Dakota. The version that you need to download is the source code [dakota-5.4-public.src.tar.gz](!https://dakota.sandia.govdistributions/dakota/5.4/dakota-5.4-public.src.tar.gz).
+
+```
+tar -xzf dakota-5.4-public.src.tar.gz
+rm dakota-5.4-public.src.tar.gz
+cd dakota-5.4.0.src/
+Add #include <stddef.h> to the top of ./dakota-5.4.0+.src/packages/teuchos/packages/teuchos/src
+cd dakota
+mkdir build
+cd build
+ccmake ..
+Set CMAKE_INSTALL_PREFIX to /usr/local/dakota , then configure and generate (then, c for configure and “g” for generate)
+export F77=gfortran
+make -j2
+sudo make install
+echo 'export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/dakota/lib' >> ~/.bashrc
+cd ../..
+rm -rf dakota-5.4.0.src/
+```
 
 ## OpenStudio (1.4.1 or higher)
 For detailed information about the build environments, please, follow the instructions on the [OpenStudio's repository on the github](https://github.com/NREL/OpenStudio/wiki/Configuring-OpenStudio-Build-Environments). This section provides a brief instructions for superbuild and additional resources for troubleshooting. 
