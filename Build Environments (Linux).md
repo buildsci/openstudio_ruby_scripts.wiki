@@ -77,6 +77,60 @@ cd OpenStudio
 ![cloned OpenStudio folder](https://raw.githubusercontent.com/buildsci/openstudio_ruby_scripts/master/builtEnvironments/clonedOpenStudio.PNG)
 
 
+* Create a build directory for building with make,
+```
+mkdir build-make
+```
+* Change to the build directory 
+```
+cd build-make
+```
+* Run cmake directly
+```
+cmake ../
+```
+* Output is similar to:
+
+```
+-- Looking for Q_WS_MAC
+-- Looking for Q_WS_MAC - not found
+-- Found Qt4: /usr/bin/qmake (found suitable version "4.8.1", minimum required is "4.6.0") 
+-- Boost version: 1.46.1
+-- Found the following Boost libraries:
+--   filesystem
+
+--   regex
+--   program_options
+--   system
+--   thread
+--   date_time
+--   serialization
+-- Found SWIG: /usr/bin/swig2.0 (found suitable version "2.0.4", minimum required is "1.3.40") 
+-- Found Ruby: /usr/bin/ruby (found version "1.8.7") 
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/user/Desktop/openstudio_compiled/OpenStudio/build-make
+```
+
+* There will now be a makefile in the build directory. To build the complete OpenStudio project, type make. If you have a multicore machine, you can build in parallel using the -j option. For example, make -j8 runs with up to 8 threads. make help will show you the available targets if you do not want to build the entire project. We recommend leaving a core or two free to prevent your computer from freezing up during the make.
+
+```
+make -j2
+```
+
+* Output (last part) is something similar to:
+```
+  -- Looking for include file pthread.h
+-- Looking for include file pthread.h - found
+-- Looking for pthread_create
+-- Looking for pthread_create - not found
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - found
+-- Found Threads: TRUE  
+```
+
 
 
 ## OpenStudio (1.4.1 or higher)
