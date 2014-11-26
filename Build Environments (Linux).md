@@ -1,6 +1,18 @@
 #Build Environments
 
 ## OpenStudio (1.4.0 or older)
+For detailed information about the build environments, please, follow the instructions on the [OpenStudio's repository on the github](https://github.com/NREL/OpenStudio/wiki/(v1.4.0-and-older)-Configuring-OpenStudio-Build-Environments). This section provides a brief instructions for superbuild and additional resources for troubleshooting.
+
+The process may take more than 2 hours for the first time that the user builds a new OpenStudio. When you have a build, updating the building takes usually less time.
+
+* **Install EnergyPlus**: Install the command line tools and [EnergyPlus 8.1](!http://apps1.eere.energy.gov/buildings/energyplus/register.cfm?goto=eplus).
+
+* **Install Core Development Tools**: First ensure you have a set of basic development tools and core dependencies. From a terminal type the following command:
+```
+sudo apt-get install dpkg-dev subversion libncurses-dev cmake-curses-gui libqt4-dev libboost-all-dev ruby-dev ruby swig libxt-dev doxygen graphviz libbz2-dev
+```
+
+ 
 
 
 
