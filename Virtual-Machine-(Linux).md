@@ -21,7 +21,7 @@ This page illustrates a simple process to install Ubuntu 14.04 through VirtualBo
 * **Step 8** You need to download a suitable Ubuntu ISO from the [Ubuntu download page](http://www.ubuntu.com/download/desktop). After OpenStudio 1.4.0, it is recommended to use Ubuntu 14.04 LTS. 
 
 * **Step 9** After you download the ISO file from the Ubuntu page, user needs to right click on the machine and make couple of changes before turning the Ubuntu machine on. In the _**Settings**_, you need to select _**Storage**_. Then, in the _**Storage**_, select the controller IDE and point out to the ISO file. In addition, you need to make sure in the _**System**_, change the order of the drives. Makes sure, _**Hard Drive**_ is the first one.
-!(hardDrive)[https://github.com/buildsci/openstudio_ruby_scripts/blob/master/virtualBox/Screenshot%202014-12-02%2015.15.19.png]
+![hardDrive](https://github.com/buildsci/openstudio_ruby_scripts/blob/master/virtualBox/Screenshot%202014-12-02%2015.15.19.png)
 
 * **Step 10** After these steps, you can turn on the machine. Follow the Ubuntu installation instructions. After the installation process is over, your machine is ready to use.
 
