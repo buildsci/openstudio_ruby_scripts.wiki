@@ -2,7 +2,7 @@
 
 This page illustrates a simple process to install Ubuntu 14.04 through VirtualBox for the installation of OpenStudio Linux version. 
 
-* **Step 1** Install [Oracle Virtual Box](https://www.virtualbox.org/wiki/Downloads)
+* **Step 1** Download [Oracle Virtual Box](https://www.virtualbox.org/wiki/Downloads) and install a suitable version of it.
 * **Step 2** Open the installed Oracle VM VirtualBOX Manager and click on _**New**_ tab.
 * **Step 3** The process requires you to select the allocation for your hard drive. 
 * **Step 4** Select the _**VDI**_ type if you install Ubuntu from ISO image. 
