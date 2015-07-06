@@ -35,4 +35,6 @@ This page illustrates a simple process to install Ubuntu 14.04 through VirtualBo
 
 ## Turn Screen Off
 * Building OpenStudio binddings usually requires couple of hours. Therefore, to make sure that the screen does not get locked when the virtual machine working, it is better to disable the lock option. You just need to navigate to the _**Appearance**_ and select _**Brightness and Lock**_. The following figure shows an example on how to turn off the lock feature:
+![systemSettings](https://github.com/buildsci/openstudio_ruby_scripts/blob/master/virtualBox/Screenshot%202014-12-02%2016.29.15.png)
+
 ![lockFeature](https://github.com/buildsci/openstudio_ruby_scripts/blob/master/virtualBox/Screenshot%202014-12-02%2016.29.28.png)
