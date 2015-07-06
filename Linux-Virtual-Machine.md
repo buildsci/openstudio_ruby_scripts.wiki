@@ -1,3 +1,5 @@
+## Create Linux Virtual Machine
+
 This page illustrates a simple process to install Ubuntu 14.04 through VirtualBox for the installation of OpenStudio Linux version. 
 
 * **Step 1** Install Oracle VM VirtualBox
@@ -8,3 +10,8 @@ This page illustrates a simple process to install Ubuntu 14.04 through VirtualBo
 * **Step 6** Make sure to select enough space for your virtual machine. 
 * **Step 7**
 * **Step 8** 
+
+## Install Guest Edition 
+
+
+## Turn Screen Off
