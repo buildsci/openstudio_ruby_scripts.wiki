@@ -18,6 +18,8 @@ This page illustrates a simple process to install Ubuntu 14.04 through VirtualBo
 * **Step 7**
 * **Step 8** 
 
+* You need to download a suitable Ubuntu ISO from the [Ubuntu download page](http://www.ubuntu.com/download/desktop). After OpenStudio 1.4.0, it is recommended to use Ubuntu 14.04 LTS. 
+
 Now, you are machine ready to use
 
 
