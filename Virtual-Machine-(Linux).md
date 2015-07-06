@@ -16,9 +16,10 @@ This page illustrates a simple process to install Ubuntu 14.04 through VirtualBo
 * **Step 6** Make sure to select enough space for your virtual machine. 
 ![spaceHardDrive](https://github.com/buildsci/openstudio_ruby_scripts/blob/master/virtualBox/Screenshot%202014-12-02%2014.57.35.png)
 * **Step 7**
-* **Step 8** 
+* **Step 8** After the new machine is ready for the installation of the Ubuntu, you will see the machine in left hand side menu. You need to download a suitable Ubuntu ISO from the [Ubuntu download page](http://www.ubuntu.com/download/desktop). After OpenStudio 1.4.0, it is recommended to use Ubuntu 14.04 LTS. 
 
-* You need to download a suitable Ubuntu ISO from the [Ubuntu download page](http://www.ubuntu.com/download/desktop). After OpenStudio 1.4.0, it is recommended to use Ubuntu 14.04 LTS. 
+* **Step 9** After you download the ISO file from the Ubuntu page, user needs to right click on the machine and select 
+
 
 Now, you are machine ready to use
 
