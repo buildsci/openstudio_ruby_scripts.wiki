@@ -4,14 +4,22 @@ This page illustrates a simple process to install Ubuntu 14.04 through VirtualBo
 
 * **Step 1** Download [Oracle Virtual Box](https://www.virtualbox.org/wiki/Downloads) and install a suitable version of it.
 * **Step 2** Open the installed Oracle VM VirtualBOX Manager and click on _**New**_ tab.
-![addNewMachine]()
+![addNewMachine](https://github.com/buildsci/openstudio_ruby_scripts/blob/master/virtualBox/Screenshot%202014-12-02%2014.56.15.png)
 
 * **Step 3** The process requires you to select the allocation for your hard drive. 
+![harDriveType](https://github.com/buildsci/openstudio_ruby_scripts/blob/master/virtualBox/Screenshot%202014-12-02%2014.57.11.png)
+
 * **Step 4** Select the _**VDI**_ type if you install Ubuntu from ISO image. 
+![virtualBoxVdi](https://github.com/buildsci/openstudio_ruby_scripts/blob/master/virtualBox/Screenshot%202014-12-02%2014.57.14.png)
 * **Step 5** Select the _Fixed size_ for the physical memory 
+![fixedSize](https://github.com/buildsci/openstudio_ruby_scripts/blob/master/virtualBox/Screenshot%202014-12-02%2014.57.18.png)
 * **Step 6** Make sure to select enough space for your virtual machine. 
+![spaceHardDrive](https://github.com/buildsci/openstudio_ruby_scripts/blob/master/virtualBox/Screenshot%202014-12-02%2014.57.35.png)
 * **Step 7**
 * **Step 8** 
+
+Now, you are machine ready to use
+
 
 ## Install Guest Addition
 * One of the features that is beneficial is to allow full screen access to the virtual machine. For this application, there is a need to install the _**Guest Additions**_. The following figure shows how to install the _**Guest Addition**_:
