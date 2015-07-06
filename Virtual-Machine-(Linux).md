@@ -17,7 +17,7 @@ This page illustrates a simple process to install Ubuntu 14.04 through VirtualBo
 * One of the features that is beneficial is to allow full screen access to the virtual machine. For this application, there is a need to install the _**Guest Additions**_. The following figure shows how to install the _**Guest Addition**_:
 ![Guest Addition](https://github.com/buildsci/openstudio_ruby_scripts/blob/master/virtualBox/Screenshot%202014-12-02%2016.23.10.png)
 
-* Sometimes after update/upgrade of the packages. The Guest Addition may not work. You need to unmount the _**Guest Addition**_ on the left panel and install it again.
+* Sometimes after update/upgrade of the packages, the Guest Addition may not work. You need to unmount the _**Guest Addition**_ on the left panel and install it again.
 
 
 ## Turn Screen Off
