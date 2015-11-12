@@ -67,7 +67,7 @@ convergenceLimits.setMinimumSystemTimestep(2)
 ```
 
 ### Facility
-This section explains different methods available in the `OS:Facility`. The following codes show how to add the exterior lights to the model.
+This section explains different methods available in the `OS:Facility`. Facility has a hierarchy that is under the `OS:Building` object. Facility works as a wrapper around the current external meters for the building or organizing outputs. For example, the following codes show how to add the exterior lights to the model.
 
 ```
 # get the facility
