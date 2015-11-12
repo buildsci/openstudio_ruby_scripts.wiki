@@ -1,5 +1,7 @@
 # Get Unique Objects
 ## Basic Methods
+`OpenStudio.idd` includes details about the unique objects in the OpenStudio. The idd file is accessible [here](https://github.com/NREL/OpenStudio/blob/develop/openstudiocore/resources/model/OpenStudio.idd). The unique objects are marked as `unique-object`. 
+
 The following objects are unique:
 * Building
 * Site
