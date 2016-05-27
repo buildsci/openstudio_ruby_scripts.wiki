@@ -16,6 +16,7 @@ The following objects are unique:
 * Convergence Limits
 * Sizing Parameters
 * Shadow Calculation
+* Year Description
 
 Therefore, to get these unique model objects, the following "get" methods need to be used:
 * getBuilding
@@ -31,6 +32,7 @@ Therefore, to get these unique model objects, the following "get" methods need t
 * getConvergenceLimits
 * getSizingParameters
 * getShadowCalculation
+* getYearDescription
 
 Then, when the user gets the unique model objects, the values for each field can be set. The following example shows how different fields in the OS:Building objects can be set.
 ```
@@ -81,4 +83,37 @@ end
 exterior_Lights_Definition = OpenStudio::Model::ExteriorLightsDefinition.new(model)
 exterior_Lights_Definition.setName("Exterior Light Level - 1500W")
 exterior_Lights_Definition.setDesignLevel(1500)
+```
+
+# Year Description
+`Year Description` is empty by default. When you ask for `getYearDescription`, this object is created in the OpenStudio model. There are different methods such as:
+* makeDate
+* setCalendarYear
+* dayOfWeek
+* dayOfMonth
+* dayOfYear
+
+The following example shows how these methods can be used.
+
+```
+require 'openstudio'
+model = OpenStudio::Model::Model.new
+yearDescription = model.getYearDescription
+
+# This starts from 2009 because OS established in 2009
+# It is possible to assign a specific year
+puts os_date = year.makeDate(100) 
+
+# This is how to set the year. First you need to make a year and then set it.
+puts yearDescription.setCalendarYear(2016) 
+             
+puts year.dayOfWeek
+
+# This provides the day name; it is important to note that 
+# `os_date.dayOfYear.valueName` and `#puts os_date.dayOfMonth.valueName` are
+# `unassigned integer`. So, they do not return any values
+puts day_of_week = os_date.dayOfWeek.valueName    
+
+puts os_date.dayOfYear
+puts os_date.dayOfMonth
 ```
